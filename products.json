@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Smartphone X1",
+    "price": 499.99,
+    "feature": "6.5-inch AMOLED display, 128GB storage, 48MP camera",
+    "company": "apple"
+  },
+  {
+    "name": "Ultra HD TV",
+    "price": 899.99,
+    "feature": "55-inch 4K resolution, HDR10+, Dolby Atmos",
+    "company": "samsung"
+  },
+  {
+    "name": "Wireless Headphones",
+    "price": 149.99,
+    "feature": "Noise cancellation, 30 hours battery, Bluetooth 5.2",
+    "company": "dell"
+  },
+  {
+    "name": "Gaming Laptop Pro",
+    "price": 1299.99,
+    "feature": "Intel i7, 16GB RAM, RTX 3060, 1TB SSD",
+    "company": "apple"
+  },
+  {
+    "name": "Smartwatch FitMax",
+    "price": 199.99,
+    "feature": "Heart rate monitor, GPS, waterproof, 7-day battery",
+    "company": "samsung"
+  }
+]
